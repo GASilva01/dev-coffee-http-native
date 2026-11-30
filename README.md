@@ -32,9 +32,7 @@ Os status aceitos são `pendente`, `pronto` e `cancelado`. Os dados são guardad
 ### Criar pedido — `POST /orders`
 
 ```bash
-curl -X POST http://localhost:3000/orders \\
-  -H "Content-Type: application/json" \\
-  -d '{"client":"Ana Silva","item":"Cappuccino"}'
+curl -X POST http://localhost:3000/orders -H "Content-Type: application/json" -d '{"client":"Ana Silva","item":"Cappuccino"}'
 ```
 
 Retorna `201 Created`, gera um ID sequencial e define o status inicial como `pendente`. Corpo inválido ou campos ausentes retornam `400 Bad Request`.
@@ -64,9 +62,7 @@ Retorna `200 OK` com o pedido ou `404 Not Found` se ele não existir.
 ### Atualizar status — `PATCH /orders/:id/status`
 
 ```bash
-curl -X PATCH http://localhost:3000/orders/1/status \\
-  -H "Content-Type: application/json" \\
-  -d '{"status":"pronto"}'
+curl -X PATCH http://localhost:3000/orders/1/status -H "Content-Type: application/json" -d '{"status":"pronto"}'
 ```
 
 Retorna `200 OK` com o pedido atualizado. Status inválido ou corpo JSON inválido retornam `400 Bad Request`; pedido inexistente retorna `404 Not Found`.
