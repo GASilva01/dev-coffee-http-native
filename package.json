@@ -1,0 +1,9 @@
+{
+  "name": "dev-coffee-http-native",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API REST em memória com o módulo HTTP nativo do Node.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
